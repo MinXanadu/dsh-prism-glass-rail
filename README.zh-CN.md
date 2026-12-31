@@ -50,3 +50,7 @@ npm test
 ```
 
 如果未找到头文件，将 `GLASS_NODE_HEADERS` 指向包含 `node_api.h` 的目录。构建后在「添加插件」中选择仓库目录。预编译 ZIP 包含 arm64 原生模块，源码仓库不含二进制。由 DSH 提供宿主环境并解析 `@deepseek-ai/schemastery` 同级依赖。
+
+## 贡献者
+
+插件作者：[@MinXanadu](https://github.com/MinXanadu) · [全部贡献者](../../graphs/contributors)

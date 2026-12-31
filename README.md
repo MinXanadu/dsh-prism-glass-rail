@@ -51,3 +51,7 @@ npm test
 ```
 
 If necessary, set `GLASS_NODE_HEADERS` to the directory containing `node_api.h`. Select this folder in **Add plugin** after building. The prebuilt ZIP includes the arm64 module; the source tree does not. DSH supplies the host environment and resolves the `@deepseek-ai/schemastery` peer.
+
+## Contributors
+
+Created by [@MinXanadu](https://github.com/MinXanadu) · [All contributors](../../graphs/contributors)

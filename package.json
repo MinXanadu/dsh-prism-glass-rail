@@ -1,0 +1,54 @@
+{
+  "name": "dsh-prism-glass-rail",
+  "version": "2.3.1",
+  "type": "module",
+  "description": "Native Liquid Glass for the DeepSeek Harness sidebar and dock, with aurora light, stars and glyph ripples on Apple silicon.",
+  "engines": {
+    "dsh": "^0.4.1-alpha.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "inject.mjs",
+    "panes.mjs",
+    "native/glass.mm",
+    "native/glass-frost.node",
+    "native/build.sh",
+    "README.md",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "docs",
+    "README.zh-CN.md",
+    "assets/cover.png",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.21.0"
+  },
+  "scripts": {
+    "build:native": "bash native/build.sh",
+    "test": "node --test test/*.test.mjs"
+  }
+}

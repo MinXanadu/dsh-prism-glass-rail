@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Liquid Glass sidebar",
+    "description": "Add native glass and aurora light to the left sidebar and right dock in DeepSeek Harness Desktop (Apple silicon, macOS 26+). In Settings, choose a frost level and an effect under Aurora Stardust, then select Save settings. This unofficial plugin briefly opens the local Electron debugger and loads native code. Local debugger access and crashes are possible. No chat text is collected. Disable the plugin and restart the app to restore the original window.",
+    "detail": "docs/DETAIL.md"
+  }
+}

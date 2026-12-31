@@ -4,7 +4,7 @@
 
 <p align="center"><b>Liquid Glass Sidebar · 液态玻璃侧边栏</b><br>Apple silicon &nbsp; · &nbsp; macOS 26+ &nbsp; · &nbsp; DeepSeek Harness Desktop</p>
 
-<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a></p>
+<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a> &nbsp; · &nbsp; <a href="LICENSE">MIT License</a></p>
 
 > 为会话栏和停靠面板铺一层通透的玻璃，让极光留在对话两侧。
 
@@ -29,7 +29,7 @@
 > [!WARNING]
 > 插件会短暂开启本机 Electron 主进程调试接口（端口 9229）并加载原生模块。其他本机进程可能访问调试接口；版本不兼容可能导致应用崩溃。请只安装你信任的版本。
 
-1. 在 [Releases](../../releases/latest) 下载 **`dsh-prism-glass-rail-2.3.1-macos-arm64.zip`**，不要选择自动生成的源码压缩包。解压到准备长期保留的位置。
+1. 在 [Releases](../../releases/latest) 下载 **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**，不要选择自动生成的源码压缩包。解压到准备长期保留的位置。
 2. 打开 DSH **插件 → 添加插件**，选择解压后含 `package.json` 的文件夹，启用插件。请勿与旧的本地版同时加载。
 3. 打开 **插件 → 已安装 → 液态玻璃侧边栏 → 设置**，调整磨砂程度，点击 **保存设置**，在主窗口查看效果。保存成功只表示配置已写入。
 

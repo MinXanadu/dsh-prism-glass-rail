@@ -4,7 +4,7 @@
 
 <p align="center"><b>Liquid Glass Sidebar · 液态玻璃侧边栏</b><br>Apple silicon &nbsp; · &nbsp; macOS 26+ &nbsp; · &nbsp; DeepSeek Harness Desktop</p>
 
-<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a></p>
+<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a> &nbsp; · &nbsp; <a href="LICENSE">MIT License</a></p>
 
 > Give the session list and dock a translucent backdrop. Keep the conversation in focus.<br>
 > 为会话栏和停靠面板铺一层通透的玻璃，让极光留在对话两侧。
@@ -30,7 +30,7 @@ Choose how much of your desktop shows through the sidebar. The glass uses **AppK
 > [!WARNING]
 > The plugin briefly opens the Electron main-process debugger on localhost (port 9229) and loads a native module. Other local processes could access the debugger. An incompatible update can crash the app. Only install a build you trust.
 
-1. Under [Releases](../../releases/latest), download **`dsh-prism-glass-rail-2.3.1-macos-arm64.zip`**, not the automatic source archive. Extract it to a permanent folder.
+1. Under [Releases](../../releases/latest), download **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**, not the automatic source archive. Extract it to a permanent folder.
 2. In DSH, open **Plugins → Add plugin** and choose the extracted directory containing `package.json`. Enable the plugin. Do not load the older local edition at the same time.
 3. Open **Plugins → Installed → Liquid Glass sidebar → Settings**. Change the frost level, select **Save settings**, then check the main window. A successful save confirms the settings, not native rendering.
 

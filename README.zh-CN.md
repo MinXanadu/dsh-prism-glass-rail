@@ -53,4 +53,6 @@ npm test
 
 ## 贡献者
 
+<a href="https://github.com/MinXanadu"><img src="https://avatars.githubusercontent.com/u/93151559?s=128" width="64" height="64" alt="MinXanadu"></a>
+
 插件作者：[@MinXanadu](https://github.com/MinXanadu) · [全部贡献者](../../graphs/contributors)

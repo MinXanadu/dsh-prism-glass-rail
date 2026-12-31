@@ -2,6 +2,9 @@
   "name": "dsh-prism-glass-rail",
   "version": "2.3.2",
   "license": "MIT",
+  "contributors": [
+    "MinXanadu (https://github.com/MinXanadu)"
+  ],
   "type": "module",
   "description": "Native Liquid Glass for the DeepSeek Harness sidebar and dock, with aurora light, stars and glyph ripples on Apple silicon.",
   "engines": {

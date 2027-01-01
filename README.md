@@ -1,17 +1,31 @@
+<p align="center"><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="assets/cover.png" width="100%" alt="Liquid Glass Sidebar · Illustration"></a></p>
+
+<h3 align="center">Copy this prompt and send it to your coding agent</h3>
+
+```text
+Check my Mac against the requirements below and find the arm64 release of Liquid Glass Sidebar.
+Explain the local debugger and native module risks. Wait for my confirmation before installing.
+https://github.com/MinXanadu/dsh-prism-glass-rail
+```
+
+<p align="center"><sub>Apple silicon · macOS 26+ · Activation briefly opens local debugger port 9229</sub></p>
+
 <p align="center">
-  <img src="assets/cover.png" alt="Liquid Glass Sidebar · 液态玻璃侧边栏 — illustrated preview / 效果示意图" width="100%">
+  <a href="https://github.com/MinXanadu/dsh-prism-glass-rail/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/dsh-prism-glass-rail" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/dsh-prism-glass-rail" alt="Release"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B-blue" alt="macOS 26+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
 </p>
 
-<p align="center"><b>Liquid Glass Sidebar · 液态玻璃侧边栏</b><br>Apple silicon &nbsp; · &nbsp; macOS 26+ &nbsp; · &nbsp; DeepSeek Harness Desktop</p>
+<p align="center"><a href="README.zh-CN.md">简体中文</a> | English &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest">Download</a></strong> &nbsp; · &nbsp; <a href="#install">Install</a></p>
 
-<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a> &nbsp; · &nbsp; <a href="LICENSE">MIT License</a></p>
+<p align="center">If you find Liquid Glass Sidebar useful, give it a ★ on GitHub.</p>
 
-> Give the session list and dock a translucent backdrop. Keep the conversation in focus.<br>
-> 为会话栏和停靠面板铺一层通透的玻璃，让极光留在对话两侧。
+## What Liquid Glass Sidebar is
 
-## Light at the edges
+Liquid Glass Sidebar brings macOS glass to the session list and dock in DeepSeek Harness Desktop. Let your wallpaper show through the left side while keeping the right panel solid.
 
-Choose how much of your desktop shows through the sidebar. The glass uses **AppKit’s native `NSGlassEffectView`**, not a CSS blur. Turn on either side independently. Terminal, code and web content keep their own backgrounds.
+The plugin uses AppKit’s **`NSGlassEffectView`**. Terminal, code and web content keep their own backgrounds.
 
 <p align="center"><img src="docs/preview.svg" width="640" alt="Illustration of glass sidebars framing an opaque conversation"></p>
 <p align="center"><sub>Illustrations, not screenshots · The material responds to your wallpaper and window position.</sub></p>
@@ -30,7 +44,7 @@ Choose how much of your desktop shows through the sidebar. The glass uses **AppK
 > [!WARNING]
 > The plugin briefly opens the Electron main-process debugger on localhost (port 9229) and loads a native module. Other local processes could access the debugger. An incompatible update can crash the app. Only install a build you trust.
 
-1. Under [Releases](../../releases/latest), download **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**, not the automatic source archive. Extract it to a permanent folder.
+1. Under [Releases](https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest), download **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**, not the automatic source archive. Extract it to a permanent folder.
 2. In DSH, open **Plugins → Add plugin** and choose the extracted directory containing `package.json`. Enable the plugin. Do not load the older local edition at the same time.
 3. Open **Plugins → Installed → Liquid Glass sidebar → Settings**. Change the frost level, select **Save settings**, then check the main window. A successful save confirms the settings, not native rendering.
 
@@ -56,4 +70,4 @@ If necessary, set `GLASS_NODE_HEADERS` to the directory containing `node_api.h`.
 
 <a href="https://github.com/MinXanadu"><img src="https://avatars.githubusercontent.com/u/93151559?s=128" width="64" height="64" alt="MinXanadu"></a>
 
-Created by [@MinXanadu](https://github.com/MinXanadu) · [All contributors](../../graphs/contributors)
+Created by [@MinXanadu](https://github.com/MinXanadu) · [All contributors](https://github.com/MinXanadu/dsh-prism-glass-rail/graphs/contributors)

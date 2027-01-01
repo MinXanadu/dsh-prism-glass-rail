@@ -1,16 +1,31 @@
+<p align="center"><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="assets/cover.png" width="100%" alt="液态玻璃侧边栏 · 效果示意图"></a></p>
+
+<h3 align="center">复制这段话，发给你的编程助手</h3>
+
+```text
+请按以下仓库检查我的 Mac 是否兼容液态玻璃侧边栏，找到 arm64 发行包。
+先解释本地调试端口和原生模块的风险，等我确认后再安装。
+https://github.com/MinXanadu/dsh-prism-glass-rail
+```
+
+<p align="center"><sub>Apple 芯片 · macOS 26+ · 启用时会短暂开放本机调试端口 9229</sub></p>
+
 <p align="center">
-  <img src="assets/cover.png" alt="Liquid Glass Sidebar · 液态玻璃侧边栏 — illustrated preview / 效果示意图" width="100%">
+  <a href="https://github.com/MinXanadu/dsh-prism-glass-rail/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/dsh-prism-glass-rail" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/dsh-prism-glass-rail" alt="Release"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B-blue" alt="macOS 26+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
 </p>
 
-<p align="center"><b>Liquid Glass Sidebar · 液态玻璃侧边栏</b><br>Apple silicon &nbsp; · &nbsp; macOS 26+ &nbsp; · &nbsp; DeepSeek Harness Desktop</p>
+<p align="center">简体中文 | <a href="README.md">English</a> &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest">下载插件</a></strong> &nbsp; · &nbsp; <a href="#安装">安装说明</a></p>
 
-<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="../../releases/latest"><b>Download / 下载安装包 ↗</b></a> &nbsp; · &nbsp; <a href="LICENSE">MIT License</a></p>
+<p align="center">如果这个项目对你有帮助，欢迎点亮右上角的 ★ Star。</p>
 
-> 为会话栏和停靠面板铺一层通透的玻璃，让极光留在对话两侧。
+## 液态玻璃侧边栏是什么？
 
-## 光停在两侧，对话留在中央
+液态玻璃侧边栏为 DeepSeek Harness 桌面端的会话列表和停靠面板加上玻璃效果。你可以只让左侧透出壁纸，右侧保持原样。
 
-侧栏使用 macOS 原生 **`NSGlassEffectView`**，不是用 CSS 模糊模拟玻璃。左侧会话栏、右侧停靠面板可单独开启。终端、代码和网页正文保留自己的背景。
+插件调用 AppKit 的 **`NSGlassEffectView`**。终端、代码和网页正文保留原有背景。
 
 <p align="center"><img src="docs/preview.svg" width="640" alt="双侧玻璃与极光围绕中央对话区域的效果示意图"></p>
 <p align="center"><sub>配图为原创示意图，并非实机截图。实际折射会随桌面壁纸和窗口位置变化。</sub></p>
@@ -29,7 +44,7 @@
 > [!WARNING]
 > 插件会短暂开启本机 Electron 主进程调试接口（端口 9229）并加载原生模块。其他本机进程可能访问调试接口；版本不兼容可能导致应用崩溃。请只安装你信任的版本。
 
-1. 在 [Releases](../../releases/latest) 下载 **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**，不要选择自动生成的源码压缩包。解压到准备长期保留的位置。
+1. 在 [Releases](https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest) 下载 **`dsh-prism-glass-rail-2.3.2-macos-arm64.zip`**，不要选择自动生成的源码压缩包。解压到准备长期保留的位置。
 2. 打开 DSH **插件 → 添加插件**，选择解压后含 `package.json` 的文件夹，启用插件。请勿与旧的本地版同时加载。
 3. 打开 **插件 → 已安装 → 液态玻璃侧边栏 → 设置**，调整磨砂程度，点击 **保存设置**，在主窗口查看效果。保存成功只表示配置已写入。
 
@@ -55,4 +70,4 @@ npm test
 
 <a href="https://github.com/MinXanadu"><img src="https://avatars.githubusercontent.com/u/93151559?s=128" width="64" height="64" alt="MinXanadu"></a>
 
-插件作者：[@MinXanadu](https://github.com/MinXanadu) · [全部贡献者](../../graphs/contributors)
+插件作者：[@MinXanadu](https://github.com/MinXanadu) · [全部贡献者](https://github.com/MinXanadu/dsh-prism-glass-rail/graphs/contributors)

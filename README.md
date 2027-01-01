@@ -1,4 +1,5 @@
-<p align="center"><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="assets/cover.png" width="100%" alt="Liquid Glass Sidebar · Illustration"></a></p>
+<p align="center"><a href="docs/preview.png"><img src="assets/live.gif" width="100%" alt="DeepSeek Harness desktop recording with glyph ripples at bottom left"></a></p>
+<p align="center"><sub>Recorded on macOS · real time · <a href="docs/preview.png">Full-resolution screenshot</a></sub></p>
 
 <h3 align="center">Copy this prompt and send it to your coding agent</h3>
 
@@ -27,8 +28,8 @@ Liquid Glass Sidebar brings macOS glass to the session list and dock in DeepSeek
 
 The plugin uses AppKit’s **`NSGlassEffectView`**. Terminal, code and web content keep their own backgrounds.
 
-<p align="center"><img src="docs/preview.svg" width="640" alt="Illustration of glass sidebars framing an opaque conversation"></p>
-<p align="center"><sub>Illustrations, not screenshots · The material responds to your wallpaper and window position.</sub></p>
+<p align="center"><img src="assets/ripple.gif" width="422" alt="Glyph ripples and aurora at the bottom of the sidebar"></p>
+<p align="center"><sub>Glyph ripples follow the pointer across the sidebar. Recorded at normal speed.</sub></p>
 
 | Look | Try this in Settings |
 | :--- | :--- |

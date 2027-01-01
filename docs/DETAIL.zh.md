@@ -1,1 +1,1 @@
-![渐变极光与星点从两侧玻璃面板底部升起，中央对话区域保持不透明](preview.svg)
+![DeepSeek Harness 液态玻璃侧边栏实机截图](preview.png)

@@ -17,8 +17,9 @@ test('one identity across host, client, configuration and patch', () => {
 for (const lang of ['zh','en']) test(`packaged metadata: ${lang}`, () => {
   const {meta} = JSON.parse(text(`locale/${lang}.json`));
   assert.ok(meta.title && meta.description && meta.description.includes('Electron'));
-  assert.match(text(meta.detail).trim(), /^!\[[^\]]+\]\(preview\.svg\)$/);
-  assert.match(text('docs/preview.svg'), /viewBox="0 0 640 360"/);
+  assert.match(text(meta.detail).trim(), /^!\[[^\]]+\]\(preview\.png\)$/);
+  const image = readFileSync(new URL('../docs/preview.png', import.meta.url));
+  assert.equal(image.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });
 
 function fixture(failSecond=false) {

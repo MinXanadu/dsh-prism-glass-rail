@@ -32,7 +32,8 @@
     "cordis.patch.yml",
     "docs",
     "README.zh-CN.md",
-    "assets/cover.png",
+    "assets/live.gif",
+    "assets/ripple.gif",
     "test"
   ],
   "dsh": {

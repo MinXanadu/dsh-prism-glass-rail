@@ -1,4 +1,5 @@
-<p align="center"><a href="https://github.com/MinXanadu/dsh-prism-glass-rail/releases/latest"><img src="assets/cover.png" width="100%" alt="液态玻璃侧边栏 · 效果示意图"></a></p>
+<p align="center"><a href="docs/preview.png"><img src="assets/live.gif" width="100%" alt="DeepSeek Harness 桌面实录：左下角的字符涟漪"></a></p>
+<p align="center"><sub>macOS 桌面实录 · 原速播放 · <a href="docs/preview.png">查看高清截图</a></sub></p>
 
 <h3 align="center">复制这段话，发给你的编程助手</h3>
 
@@ -27,8 +28,8 @@ https://github.com/MinXanadu/dsh-prism-glass-rail
 
 插件调用 AppKit 的 **`NSGlassEffectView`**。终端、代码和网页正文保留原有背景。
 
-<p align="center"><img src="docs/preview.svg" width="640" alt="双侧玻璃与极光围绕中央对话区域的效果示意图"></p>
-<p align="center"><sub>配图为原创示意图，并非实机截图。实际折射会随桌面壁纸和窗口位置变化。</sub></p>
+<p align="center"><img src="assets/ripple.gif" width="422" alt="侧栏底部的字符涟漪与渐变光带"></p>
+<p align="center"><sub>鼠标经过侧栏时，字符涟漪随之移动。原速实录。</sub></p>
 
 | 想要的效果 | 在设置里试试 |
 | :--- | :--- |
